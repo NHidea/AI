@@ -1,0 +1,49 @@
+# Python/venv/build
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+*.egg-info/
+build/
+dist/
+
+# Secrets
+.env
+.env.*
+*.pem
+*.key
+*.crt
+*.p12
+service_account*.json
+!/.env.example
+
+# Artifacts / models / data
+faiss.index
+*.pkl
+*.pt
+*.bin
+*.ckpt
+*.onnx
+*.tflite
+*.db
+*.sqlite*
+*.parquet
+logs/
+*.log
+resp.json
+
+# KB & model dirs (keep placeholders)
+kb/**
+models/**
+!kb/.gitkeep
+!models/.gitkeep
+
+# Docker compose (보통 민감 env 섞임)
+docker-compose*.yml
+compose*.yml
+
+# Jupyter / OS
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
